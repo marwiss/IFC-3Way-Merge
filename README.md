@@ -1,5 +1,7 @@
 # IFC Three-Way Merge
 
+**Repositories about IFC:** [Dataregium](https://github.com/marwiss/Dataregium) · [Dataspatium](https://github.com/marwiss/Dataspatium) · **IFC-3Way-Merge** · [IFC-DB](https://github.com/marwiss/IFC-DB) · [IFC-Examples](https://github.com/marwiss/IFC-Examples) · [IFC-Model-Ops](https://github.com/marwiss/IFC-Model-Ops) · [IFC-Schema-Viewer](https://github.com/marwiss/IFC-Schema-Viewer)
+
 Git-like simple three-way merge of IFC STEP data.
 
 Two descendants of an IFC file (ours and theirs) are merged against their common ancestor (base), entity instance by
