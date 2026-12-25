@@ -16,7 +16,7 @@
   <a href="https://github.com/marwiss/IFC-Schema-Viewer"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/repos/ifc-schema-viewer-dark.svg"><img src="docs/images/repos/ifc-schema-viewer-light.svg" height="36" alt="IFC-Schema-Viewer"></picture></a>
 </p>
 
-Git-like simple three-way merge of IFC STEP data.
+Git-like simple three-way merge of IFC STEP data, in JavaScript and Python, with conflicts reported.
 
 Two descendants of an IFC file (ours and theirs) are merged against their common ancestor (base), entity instance by
 entity instance (`#id=IFCTYPE(...);`): instances are matched by id, changes to different attributes of one instance
