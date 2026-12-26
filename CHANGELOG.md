@@ -5,6 +5,12 @@ and what changed for a caller (new fields in the result, changed rules, fixes). 
 version, the corpus, the tests or the documentation says that the script is unchanged, so that a copy of the script
 can be kept without comparing files. The same text goes into the notes of the tag's release.
 
+## Unreleased
+
+- `src/ifc3way.js`: unchanged since 0.8.1.
+- The licence has an additional term under section 7 b of the AGPL: every work that contains this code shows its users the
+  attribution in `NOTICE` (README, "Licence"). The help of both command lines shows it. Releases up to 0.8.1 are not affected.
+
 ## 0.8.1 (2026-11-30)
 
 - `src/ifc3way.js`: SHA-256 `5398400a91f866b88df55f922c1d630e84b73776aa1d4775dd05d2f3ce12a695`. Changed since 0.8.0.

@@ -9,7 +9,7 @@ build-backend = "maturin"
 name = "ifc-three-way-merge-speedups"
 description = "Optional speedups for ifc3way, the Python version of IFC Three-Way Merge"
 license = "AGPL-3.0-or-later"
-license-files = ["LICENSE"]
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.10"
 dynamic = ["version"]
 

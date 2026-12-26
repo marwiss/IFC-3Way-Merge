@@ -139,6 +139,7 @@ compare.
 | `test/` | the test runners, the cross-check of the two versions, the corpus generator and the timing scripts |
 | `CHANGELOG.md` | each release: whether `src/ifc3way.js` changed since the previous tag, its SHA-256 and what changed for a caller |
 | `LICENSE` | the GNU Affero General Public License v3.0; `python/LICENSE` is the same text for the package |
+| `NOTICE` | the attribution that every work with this code shows its users; `python/NOTICE` and `speedups/NOTICE` are the same text |
 | `tools/schema_tables.py` | writes the tables of set attributes and attribute names into both versions from buildingSMART's EXPRESS schemas, which are not in this repository (`docs/rules.md` 5.4, 9.1) |
 
 ## JavaScript
@@ -270,7 +271,26 @@ only its outputs (`reference.ifc` or `reference.txt` in each case folder) come i
 
 ## Licence
 
-IFC Three-Way Merge is licensed under the GNU Affero General Public License v3.0 or later ([LICENSE](LICENSE)). The copyright
-holder also lets [Dataspatium](https://github.com/marwiss/Dataspatium), the OpenCDE client that copies
-`src/ifc3way.js`, use that copy under Dataspatium's own licence. The IFC schemas that the tables in both versions are
-generated from are buildingSMART's and are not part of this repository.
+IFC Three-Way Merge is licensed under the GNU Affero General Public License v3.0 or later ([LICENSE](LICENSE)), with the
+additional terms below, given under section 7 of that licence. They are part of the licence of every copy and must be kept with it.
+
+### Attribution (section 7 b)
+
+Every work that contains IFC Three-Way Merge or a part of it, modified or not, must show its users this attribution
+([NOTICE](NOTICE)):
+
+> Uses IFC Three-Way Merge, https://github.com/marwiss/IFC-3Way-Merge, licensed under AGPL-3.0-or-later.
+
+- The link must be one that the user can follow or copy.
+- The attribution must be shown where the users of the work read about it: in an About or credits view, on a licence page, in the
+  Appropriate Legal Notices of an interactive user interface (section 0 of the licence), or, for a command-line program, in the
+  output of its version or help option. A notice only in source code, in a repository or in files that the users do not see is not
+  enough.
+- A modified version also says that it is modified.
+
+### Dataspatium
+
+The copyright holder also lets [Dataspatium](https://github.com/marwiss/Dataspatium), the OpenCDE client that copies
+`src/ifc3way.js`, use that copy under Dataspatium's own licence. The attribution above applies to Dataspatium as well.
+
+The IFC schemas that the tables in both versions are generated from are buildingSMART's and are not part of this repository.

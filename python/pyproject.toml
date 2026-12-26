@@ -1,7 +1,7 @@
 # The Python package of IFC Three-Way Merge. Install it from the repository, pinned to a release tag or a commit:
 #   pip install "git+https://github.com/marwiss/ifc-three-way-merge@v0.8.1#subdirectory=python"
 # or from a checkout: pip install ./python
-# LICENSE here is a copy of the repository's, since the package is built from this folder alone.
+# LICENSE and NOTICE here are copies of the repository's, since the package is built from this folder alone.
 [build-system]
 requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
@@ -10,7 +10,7 @@ build-backend = "setuptools.build_meta"
 name = "ifc-three-way-merge"
 description = "Git-like simple three-way merge of IFC STEP data"
 license = "AGPL-3.0-or-later"
-license-files = ["LICENSE"]
+license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.10"
 dependencies = []
 dynamic = ["version"]

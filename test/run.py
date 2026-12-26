@@ -606,13 +606,15 @@ def name_checks():
 
 
 def package_checks():
-    """The two versions carry the same version number, and the package's licence file is the repository's."""
+    """The two versions carry the same version number, and the package's licence and notice are the repository's."""
     print('package')
     js = re.search(r"const VERSION = '([^']*)';", (ROOT / 'src' / 'ifc3way.js').read_text('utf-8'))
     check('same version in JavaScript and Python', js is not None and js.group(1) == M.__version__,
           js.group(1) if js else 'no VERSION in src/ifc3way.js')
     check('python/LICENSE is LICENSE', (ROOT / 'python' / 'LICENSE').read_bytes() == (ROOT / 'LICENSE').read_bytes())
     check('speedups/LICENSE is LICENSE', (ROOT / 'speedups' / 'LICENSE').read_bytes() == (ROOT / 'LICENSE').read_bytes())
+    for folder in ('python', 'speedups'):
+        check(f'{folder}/NOTICE is NOTICE', (ROOT / folder / 'NOTICE').read_bytes() == (ROOT / 'NOTICE').read_bytes())
     cargo = re.search(r'^version = "([^"]*)"', (ROOT / 'speedups' / 'Cargo.toml').read_text('utf-8'), re.M)
     check('the speedups carry the same version', cargo is not None and cargo.group(1) == M.__version__,
           cargo.group(1) if cargo else 'no version in speedups/Cargo.toml')

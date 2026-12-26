@@ -66,6 +66,8 @@ options:
   --version             show program's version number and exit
 
 Exit code 0: merged; 1: conflicts; 2: invalid input or usage.
+
+IFC Three-Way Merge, https://github.com/marwiss/IFC-3Way-Merge, licensed under AGPL-3.0-or-later.
 `;
 
 /** Ends the command for a usage error, as Python's argparse does: the usage and the error on standard error. */

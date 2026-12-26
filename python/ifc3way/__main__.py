@@ -31,7 +31,10 @@ EXIT_MERGED, EXIT_CONFLICTS, EXIT_ERROR = 0, 1, 2
 
 def _arguments(argv):
     p = argparse.ArgumentParser(prog='python -m ifc3way', description='Three-way merge of IFC STEP files.',
-                                epilog='Exit code 0: merged; 1: conflicts; 2: invalid input or usage.')
+                                formatter_class=argparse.RawDescriptionHelpFormatter,
+                                epilog='Exit code 0: merged; 1: conflicts; 2: invalid input or usage.\n\n'
+                                       'IFC Three-Way Merge, https://github.com/marwiss/IFC-3Way-Merge, '
+                                       'licensed under AGPL-3.0-or-later.')
     p.add_argument('base', help='the common ancestor')
     p.add_argument('ours', help='one descendant; its added entities get new ids when both sides added entities')
     p.add_argument('theirs', help='the other descendant; it keeps its ids')
